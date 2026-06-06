@@ -52,4 +52,9 @@
     
     <!-- Privacy -->
     <string name="privacy_notice">All your data is stored locally on your device. Nothing is sent to external servers.</string>
+
+    <!-- Delete confirmation -->
+    <string name="delete_title">Delete item</string>
+    <string name="delete_message">Are you sure you want to delete this item?</string>
+    <string name="delete">Delete</string>
 </resources>

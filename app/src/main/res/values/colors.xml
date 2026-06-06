@@ -1,36 +1,43 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Earthy Color Palette -->
-    <color name="terracotta">#C97356</color>
-    <color name="terracotta_dark">#B55D42</color>
-    <color name="terracotta_light">#D89A7A</color>
-    
-    <color name="sage">#8B9B7E</color>
-    <color name="sage_light">#A4B396</color>
-    <color name="sage_dark">#7A8A6E</color>
-    
-    <color name="cream">#F7F4ED</color>
-    <color name="warm_white">#FDFBF7</color>
-    <color name="soft_brown">#6B5D56</color>
-    <color name="warm_gray">#9B8F86</color>
-    
-    <!-- Accent Colors -->
-    <color name="accent_clay">#D89A7A</color>
-    
+    <!-- Minimal Monochrome Palette
+         Names kept for backwards-compat with existing layouts; values updated. -->
+
+    <!-- Accent (amber) - replaces former terracotta -->
+    <color name="terracotta">#B45309</color>
+    <color name="terracotta_dark">#92400E</color>
+    <color name="terracotta_light">#FEF3C7</color>
+
+    <!-- Greys - replace former sage tones -->
+    <color name="sage">#5B5B5B</color>
+    <color name="sage_light">#E5E5E5</color>
+    <color name="sage_dark">#0F0F0F</color>
+
+    <!-- Surfaces - replace former cream/warm_white -->
+    <color name="cream">#FFFFFF</color>
+    <color name="warm_white">#FAFAFA</color>
+
+    <!-- Text - replace former soft_brown / warm_gray -->
+    <color name="soft_brown">#0F0F0F</color>
+    <color name="warm_gray">#8C8C8C</color>
+
+    <!-- Accent (kept for compatibility) -->
+    <color name="accent_clay">#B45309</color>
+
     <!-- UI Elements -->
-    <color name="divider">#E8E4DC</color>
-    <color name="ripple">#20000000</color>
+    <color name="divider">#EDEDED</color>
+    <color name="ripple">#14000000</color>
     <color name="overlay">#80000000</color>
-    
-    <!-- Shadows (for elevation) -->
-    <color name="shadow_soft">#146B5D56</color>
-    <color name="shadow_medium">#1F6B5D56</color>
-    
+
+    <!-- Shadows (subtler, neutral) -->
+    <color name="shadow_soft">#0F000000</color>
+    <color name="shadow_medium">#1A000000</color>
+
     <!-- Status Colors -->
-    <color name="favorite_yellow">#E8B84B</color>
-    <color name="error">#C9675C</color>
-    <color name="success">#8B9B7E</color>
-    
+    <color name="favorite_yellow">#B45309</color>
+    <color name="error">#B91C1C</color>
+    <color name="success">#15803D</color>
+
     <!-- Material Design Standards -->
     <color name="white">#FFFFFF</color>
     <color name="black">#000000</color>
