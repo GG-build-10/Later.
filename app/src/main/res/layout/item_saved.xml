@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/cardView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    style="@style/Widget.Later.CardView"
+    android:clickable="true"
+    android:focusable="true"
+    app:rippleColor="@color/ripple">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Card Content -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="10dp"
+            android:gravity="center_vertical">
+
+            <!-- Thumbnail -->
+            <ImageView
+                android:id="@+id/thumbnailImage"
+                android:layout_width="60dp"
+                android:layout_height="60dp"
+                android:layout_marginEnd="10dp"
+                android:scaleType="centerCrop"
+                android:background="@color/sage_light"
+                android:contentDescription="Article thumbnail"
+                tools:src="@android:drawable/ic_menu_gallery"/>
+
+            <!-- Text Content -->
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <!-- Title -->
+                <TextView
+                    android:id="@+id/titleText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.Later.Body1"
+                    android:textColor="@color/soft_brown"
+                    android:fontFamily="sans-serif-medium"
+                    android:textSize="14sp"
+                    android:lineSpacingMultiplier="1.3"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    tools:text="The Art of Slow Living in Modern Times"/>
+
+                <!-- Excerpt -->
+                <TextView
+                    android:id="@+id/excerptText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:textAppearance="@style/TextAppearance.Later.Body2"
+                    android:textColor="@color/warm_gray"
+                    android:textSize="11sp"
+                    android:lineSpacingMultiplier="1.4"
+                    android:maxLines="2"
+                    android:ellipsize="end"
+                    tools:text="Exploring mindful practices and intentional choices that bring peace..."/>
+
+                <!-- Metadata -->
+                <LinearLayout
+                    android:id="@+id/metadataLayout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical">
+
+                    <TextView
+                        android:id="@+id/siteNameText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textAppearance="@style/TextAppearance.Later.Caption"
+                        android:textColor="@color/sage"
+                        android:textSize="11sp"
+                        android:maxLines="1"
+                        android:ellipsize="end"
+                        tools:text="Medium"/>
+
+                    <TextView
+                        android:id="@+id/readingTimeText"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="6dp"
+                        android:textAppearance="@style/TextAppearance.Later.Caption"
+                        android:textColor="@color/sage"
+                        android:textSize="11sp"
+                        tools:text="• 8 min read"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <!-- Action Buttons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="end"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="8dp">
+
+            <ImageButton
+                android:id="@+id/favoriteButton"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/button_background_rounded"
+                android:src="@android:drawable/btn_star_big_off"
+                android:tint="@color/warm_gray"
+                android:scaleType="centerInside"
+                android:padding="4dp"
+                android:contentDescription="@string/action_favorite"/>
+
+            <ImageButton
+                android:id="@+id/moreButton"
+                android:layout_width="28dp"
+                android:layout_height="28dp"
+                android:background="@drawable/button_background_rounded"
+                android:src="@android:drawable/ic_menu_more"
+                android:tint="@color/warm_gray"
+                android:scaleType="centerInside"
+                android:padding="4dp"
+                android:contentDescription="More options"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Later.</string>
+    
+    <!-- Main Activity -->
+    <string name="action_add">Add</string>
+    <string name="action_search">Search</string>
+    <string name="action_filter">Filter</string>
+    <string name="action_settings">Settings</string>
+    
+    <!-- Navigation -->
+    <string name="nav_my_list">My List</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_articles">Articles</string>
+    <string name="nav_videos">Videos</string>
+    <string name="nav_archived">Archive</string>
+    
+    <!-- Add Item -->
+    <string name="add_url_hint">Paste URL or type to search</string>
+    <string name="add_url_title">Add New Item</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="saving">Saving…</string>
+    <string name="saved_successfully">Saved successfully</string>
+    <string name="error_saving">Error saving item</string>
+    <string name="error_invalid_url">Please enter a valid URL</string>
+    
+    <!-- Item Actions -->
+    <string name="action_favorite">Favorite</string>
+    <string name="action_archive">Archive</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_share">Share</string>
+    <string name="action_open_browser">Open in Browser</string>
+    
+    <!-- Reader -->
+    <string name="reading_time">%d min read</string>
+    <string name="offline_available">Available offline</string>
+    
+    <!-- Empty States -->
+    <string name="empty_list_title">Nothing here yet</string>
+    <string name="empty_list_message">Save articles, videos, and links to read later</string>
+    <string name="empty_favorites_title">No favorites yet</string>
+    <string name="empty_favorites_message">Tap the star icon to add items to your favorites</string>
+    <string name="empty_search_title">No results found</string>
+    <string name="empty_search_message">Try a different search term</string>
+    
+    <!-- Content types -->
+    <string name="type_article">Article</string>
+    <string name="type_video">Video</string>
+    <string name="type_link">Link</string>
+    <string name="type_newsletter">Newsletter</string>
+    
+    <!-- Privacy -->
+    <string name="privacy_notice">All your data is stored locally on your device. Nothing is sent to external servers.</string>
+</resources>
